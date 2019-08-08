@@ -20,7 +20,7 @@
 ![Mockito Concept](https://scontent.fhan2-1.fna.fbcdn.net/v/t1.15752-9/68884753_494327724661774_8924112566939025408_n.png?_nc_cat=103&_nc_oc=AQkJwoODC89a_IVxQVjgI_Vg3POBc1A2T7LCxFhl8AYAQJEAC88-dT-CgLpCp2nTwyk&_nc_ht=scontent.fhan2-1.fna&oh=c7ad394c54b19203d6ea23e831e387a3&oe=5DA42E99)
 
 ## Triển khai Mockito trong Android
-Trong file Gradle :
+Để sử dụng Mockito chúng ta cần thêm thư viện này vào project. Trong file Gradle chúng ta thêm đoạn code sau:
 
 ~~~java
 dependencies {
