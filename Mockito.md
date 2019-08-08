@@ -1,6 +1,5 @@
 ## Mockito là gì?
-- Là một dự án mã nguồn mở cũng cấp một cách dễ dàng để làm việc với các đối tượng Mock
-- Sử dụng Mockito tạo ra các đối tượng fake kế thừa các class hoặc các interface của bạn
+- là một framework hỗ trợ tạo unit test bằng cách sử dụng các đối tượng giả (Mock hay TestDouble) theo cách dễ sử dụng mà không tạo ra “nhiễu” từ các tương tác không liên quan.
 
 ## Tại sao cần sử dụng Mockito
 - Phá vỡ sự phụ thuộc
@@ -10,10 +9,26 @@
 - Cải thiện thiết kế code
 
 ## Lợi ích của Mockito
-➢ Không cần phải viết các đối tượng Mock bằng tay.
-➢ Đơn giản “Set-Run-Verify”
-➢ Tái cấu trúc an toàn
-➢ Hỗ trợ trả về giá trị và ngoại lệ.
-➢ Xử lý tham số linh hoạt
-➢ Thiết lập dễ dàng
-➢ Dễ học
+- Đơn giản: dễ dàng tạo các đối tượng giả và giả lập kết quả, hành vi test.
+- Số lượng API của Mockito không nhiều, nhưng đáp ứng đầy đủ các yêu cầu để giả lập các hành vi test.
+- Tập trung vào test các hành vi cụ thể, giảm thiểu các phiền nhiễu từ các tương tác không liên quan.
+- Hỗ trợ trả về giá trị và ngoại lệ.
+- Thiết lập dễ dàng
+- Dễ học
+
+## Kịch bản của Mockito
+![Mockito Concept](https://scontent.fhan2-1.fna.fbcdn.net/v/t1.15752-9/68884753_494327724661774_8924112566939025408_n.png?_nc_cat=103&_nc_oc=AQkJwoODC89a_IVxQVjgI_Vg3POBc1A2T7LCxFhl8AYAQJEAC88-dT-CgLpCp2nTwyk&_nc_ht=scontent.fhan2-1.fna&oh=c7ad394c54b19203d6ea23e831e387a3&oe=5DA42E99)
+
+## Triển khai Mockito trong Android
+Trong file Gradle :
+
+~~~java
+dependencies {
+ // ... more entries
+ testCompile 'junit:junit:4.12'
+ // required if you want to use Mockito for unit tests
+ testCompile 'org.mockito:mockito-core:2.7.22'
+ // required if you want to use Mockito for Android tests
+ androidTestCompile 'org.mockito:mockito-android:2.7.22'
+}
+~~~
