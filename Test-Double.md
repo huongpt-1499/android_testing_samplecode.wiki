@@ -7,11 +7,11 @@ Bản chất của Unit test là kiểm thử đơn vị chỉ mình nó làm sa
 
 Mọi người có thể tham khảo thêm về [Dependency](https://en.wikipedia.org/wiki/Dependency_injection)
 
-## Vậy khó kiểm tra như thế nào ?
+### Vậy khó kiểm tra như thế nào ?
 
 Đơn giản: Khi một phụ thuộc có tác dụng phụ. Ý của câu này, một chức năng đang gọi cái gì đấy bên ngoài, chẳng hạn như call API, truy vấn database, kiểm tra trạng thái status... sẽ gây ra những kết quả không như mong đợi. Trong phạm vi Unit Test chúng ta sẽ không xử lý được vấn đề đó 
 
 => Điều đó sinh ra **Test Double**
 
 ## Test Double
-Định nghĩa: Trong công nghệ phần mềm và khoa học máy tính, các lập trình viên sử dụng một kỹ thuật gọi là kiểm thử đơn vị tự động (Automation Test) để nâng cao chất lượng của phần mềm. Thông thường, phần mềm lúc release bao gồm một tập hợp các đối tượng hoặc phương thức phức tạp liên kết với nhau để tạo ra kết quả cuối cùng. Trong Automation Test, có thể cần phải sử dụng các đối tượng hoặc phương thức giả trông giống và có tương tác giống như các đối tượng dự định như lúc release của chúng, nhưng thực sự là các phiên bản đơn giản hóa để giảm độ phức tạp và tạo điều kiện cho việc test. Một kiểm tra kép là một thuật ngữ chung (meta) được sử dụng cho các đối tượng hoặc phương thức này.
+**Định nghĩa**: Trong công nghệ phần mềm và khoa học máy tính, các lập trình viên sử dụng một kỹ thuật gọi là kiểm thử đơn vị tự động (Automation Test) để nâng cao chất lượng của phần mềm. Thông thường, phần mềm lúc release bao gồm một tập hợp các đối tượng hoặc phương thức phức tạp liên kết với nhau để tạo ra kết quả cuối cùng. Trong Automation Test, có thể cần phải sử dụng các đối tượng hoặc phương thức giả trông giống và có tương tác giống như các đối tượng dự định như lúc release của chúng, nhưng thực sự là các phiên bản đơn giản hóa để giảm độ phức tạp và tạo điều kiện cho việc test. Một kiểm tra kép là một thuật ngữ chung (meta) được sử dụng cho các đối tượng hoặc phương thức này.
