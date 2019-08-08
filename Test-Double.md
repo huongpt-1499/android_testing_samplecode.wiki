@@ -22,3 +22,5 @@ Mọi người có thể tham khảo thêm về [Dependency](https://en.wikipedi
 - **Stub object** là một chương trình hoặc thành phần giả lập dùng để kiểm thử, nó cung cấp câu trả lời cho các cuộc gọi trong khi kiểm thử. Thông thường nó không đáp lại bất kỳ thứ gì ngoài những gì đã được lập trình cho kiểm thử.
 - **Mock object (MO)** là một đối tượng, dùng để giả lập hành vi của các class bên ngoài để thực hiện hành vi mà chúng ta mong muốn. Những giả lập này do chúng ta quản lý nên nó đảm bảo chất lượng của những đoạn code mà chúng ta đang viết Unit Test.
 - **Spy object** : là một trường hợp đặc biệt của **Stub** và **Mock**, nó có thể gọi thực sự behavior của dependency hoặc mock một số behavior nếu cần.
+
+Một trong những Framework hỗ trợ Test Double tốt nhất trên Android là [Mockito](https://github.com/huongpt-1499/android_testing_samplecode/wiki/Mockito) 
