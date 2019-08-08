@@ -1,4 +1,4 @@
-# Tài liệu JUnit + Mockito
+# Tài liệu Unit testing
 
 ### Giới thiệu
 Đây là 1 số tài liệu liên quan đến việc viết Unit test.
