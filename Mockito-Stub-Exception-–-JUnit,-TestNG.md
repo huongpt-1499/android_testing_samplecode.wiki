@@ -33,7 +33,7 @@ class JUnitMockitoStubExceptions {
 Để đơn giản, chúng tôi đang mock class List. Tương tự, chúng ta cũng có thể giả định bất kỳ đối tượng nào khác và chỉ định hành vi của nó để đưa ra một ngoại lệ khi một phương thức cụ thể được gọi.
 
 ## Mockito Stub Exception – TestNG
-Nếu bạn sử dụng [TestNG](https://github.com/huongpt-1499/android_testing_samplecode/wiki/TestNG-Framework) framework, 
+Nếu bạn sử dụng [TestNG](https://www.journaldev.com/21219/testng-tutorial) framework, 
 sau đó chúng ta có thể sử dụng khẳng định assertThrows.
 ~~~java
 @Test
