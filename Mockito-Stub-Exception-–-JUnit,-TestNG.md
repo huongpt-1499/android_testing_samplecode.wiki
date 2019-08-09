@@ -35,3 +35,21 @@ class JUnitMockitoStubExceptions {
 ## Mockito Stub Exception – TestNG
 Nếu bạn sử dụng [TestNG](https://github.com/huongpt-1499/android_testing_samplecode/wiki/TestNG-Framework) framework, 
 sau đó chúng ta có thể sử dụng khẳng định assertThrows.
+~~~java
+@Test
+void test() {
+	List<String> list = mock(List.class);
+	when(list.size()).thenThrow(new RuntimeException("size() method not supported"));
+
+	assertThrows(RuntimeException.class, () -> list.size());
+}
+~~~
+Nếu bạn muốn test ngoại tệ , chỉ cần sử dụng chú thích **@Test** với **expectedExceptions** và **expectedExceptionsMessageRegExp** như ví dụ sau:
+~~~java
+@Test(expectedExceptions = RuntimeException.class, expectedExceptionsMessageRegExp = "size method not supported")
+void test1() {
+	List<String> list = mock(List.class);
+	when(list.size()).thenThrow(new RuntimeException("size method not supported"));
+	list.size();
+}
+~~~
