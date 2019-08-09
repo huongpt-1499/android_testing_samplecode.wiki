@@ -21,7 +21,13 @@
 
 ## Triển khai Mockito trong Android
 Để sử dụng Mockito chúng ta cần thêm thư viện này vào project. Trong file Gradle chúng ta thêm đoạn code sau:
+### Using Gradle for a Java project
+~~~java
+repositories { jcenter() }
+dependencies { testImplementation 'org.mockito:mockito-core:2.7.22' }
+~~~
 
+### Using Gradle for an Android project
 ~~~java
 dependencies {
  // ... more entries
