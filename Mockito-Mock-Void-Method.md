@@ -1,15 +1,13 @@
-Most of the times Mockito when() method is good enough to mock an object’s behavior. But when we have to mock a void method, we can’t use when().
+Hầu hết trong mọi trường hợp Mockito when() đủ tốt để mock một hành vi của một đối tượng. Nhưng khi chúng ta mock một phương thức void, chúng ta không thể sử dụng when() cho trường hợp này
 
 ## Mockito Mock Void Method
-Mockito provides following methods that can be used to mock void methods.
+Mockito cung cấp hàm sử dụng để mock một phương thức void.
 
-doAnswer(): We can use this to perform some operations when a mocked object method is called that is returning void.
-doThrow(): We can use doThrow() when we want to stub a void method that throws exception.
-Let’s create a simple class with a void method that we will mock in our test classes.
+doAnswer(): Chúng ta có thể sử dụng điều này để thực hiện một số thao tác khi một đối tượng mock được gọi và trả về void.
+doThrow(): chúng ta có thể sử dụng doThrow() khi muốn một phương thức void ném ra một ngoại lệ.
+Hay theo dõi ví dụ dưới đây
 
 ~~~java
-package com.journaldev;
-
 public class Employee {
 
 	private String name;
@@ -28,7 +26,7 @@ public class Employee {
 ~~~
 
 ## Mockito mock void method example
-Mockito doAnswer() method takes Answer as argument. It’s a functional interface so we can use lambda expression for its implementation.
+Phương thức Mockito doAnswer() lấy Answer như một đối số. 
 
 ~~~java
 doAnswer((i) -> {
@@ -37,18 +35,18 @@ doAnswer((i) -> {
 	return null;
 }).when(emp).setName(anyString());
 ~~~
-Notice that return null statement is required since we are mocking void method.
+
+Lưu ý rằng câu lệnh null trả về là bắt buộc vì chúng ta đang mock phương thức void.
 
 ## Mockito mock void method with exception
-Below code snippet shows how to use doThrow() method to mock void methods with the exception.
+Đoạn mã dưới đây cho thấy cách sử dụng phương thức doThrow () để giả định các phương thức void với ngoại lệ
 
 ~~~java
 doThrow(IllegalArgumentException.class).when(emp).setName(null);
 ~~~
 
-## JUnit Mockito mock void method example
-Here is a complete example in JUnit where I am using Mockito to mock void method.
-
+## JUnit Mockito mock void method
+Dưới đây là ví dụ trong JUnit , tôi sử dụng Mockito để mock một phương thức void
 ~~~java
 package com.journaldev.mockito.voidmethod;
 
