@@ -13,10 +13,10 @@
 * Matchers and assertThat - cách sử dụng Hamcrest matchers
 * Rules - dừng mở rộng lớp test trừu tượng và xây dựng các rule viết test.
 * AssertJ - thư viện java cung cấp tập assert phong phú.
-* Mockito - 
+* Mockito - framework hỗ trợ tạo unit test bằng cách sử dụng các đối tượng giả.
 * ...
 
 ### Tài liệu tham khảo
 * [JUnit wiki](https://github.com/junit-team/junit4/wiki)
 * [AssertJ](https://assertj.github.io/doc/#assertj-core-assertions-guide)
-* [Mockito](Mockito)
+* [Mockito](https://github.com/mockito/mockito)
